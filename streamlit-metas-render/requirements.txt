@@ -1,0 +1,8 @@
+streamlit>=1.20
+pandas
+psycopg2-binary
+plotly
+bcrypt
+python-dotenv
+openpyxl
+sqlalchemy
